@@ -2,6 +2,7 @@
 id = "SMTN-003"
 series_id = "SMTN"
 canonical_url = "https://smtn-003.lsst.io/"
+date_created = 2017-04-14T22:59:24Z
 github_url = "https://github.com/lsst-sims/smtn-003"
 github_default_branch = "main"
 organization.name = "Vera C. Rubin Observatory"
