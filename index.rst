@@ -1,8 +1,13 @@
-:tocdepth: 1
-.. Please do not modify tocdepth; will be fixed when a new Sphinx theme is shipped.
+##################################
+Trailing Losses for Moving Objects
+##################################
+
+.. abstract::
+
+   Calculating trailing losses for moving objects.
 
 
-.. sectnum::
+
 
 Solar system objects move across the image during an exposure. If the movement is significant,
 the signal to noise ratio of the object decreases compared to an equivalent stationary object.
