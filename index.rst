@@ -7,7 +7,7 @@ Trailing Losses for Moving Objects
    Calculating trailing losses for moving objects.
 
 
-
+.. Add content below. Do not include the document title.
 
 Solar system objects move across the image during an exposure. If the movement is significant,
 the signal to noise ratio of the object decreases compared to an equivalent stationary object.
@@ -37,7 +37,7 @@ the signal to noise ratio of the object decreases compared to an equivalent stat
    :name: fig-trailing-losses-X
    :target: ../../_static/dmag_trailing_X.png
 
-   Trailing losses as a function of "X" = velocity(deg/day) * exposure time(s) / seeing(") / 24.0. 
+   Trailing losses as a function of "X" = velocity(deg/day) * exposure time(s) / seeing(") / 24.0.
 
 
 .. code-block:: py
@@ -69,13 +69,3 @@ the signal to noise ratio of the object decreases compared to an equivalent stat
       dmag['trail'] = 1.25 * np.log10(1 + a_trail*x**2/(1+b_trail*x))
       dmag['detect'] = 1.25 * np.log10(1 + a_det*x**2 / (1+b_det*x))
       return dmag
-
-
-
-.. Add content below. Do not include the document title.
-
-.. note::
-
-   **This technote is not yet published.**
-
-   Calculating trailing losses for moving objects.
