@@ -2,6 +2,8 @@
 Trailing Losses for Moving Objects
 ##################################
 
+DOI: `10.71929/rubin/3408483 <https://doi.org/10.71929/rubin/3408483>`_
+
 .. abstract::
 
   Trailing losses occur for Solar System objects when their motion during an image results in their detection covering more than the equivalent stellar PSF for that image.
