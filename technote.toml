@@ -1,0 +1,19 @@
+[technote]
+id = "SMTN-003"
+series_id = "SMTN"
+canonical_url = "https://smtn-003.lsst.io/"
+date_created = 2017-04-14T22:59:24Z
+github_url = "https://github.com/lsst-sims/smtn-003"
+github_default_branch = "main"
+doi = "https://doi.org/10.71929/rubin/3408483"
+organization.name = "Vera C. Rubin Observatory"
+organization.ror = "https://ror.org/048g3cy84"
+license.id = "CC-BY-4.0"
+[[technote.authors]]
+name = {given = "R. Lynne", family = "Jones"}
+internal_id = "jonesrl"
+orcid = "https://orcid.org/0000-0001-5916-0031"
+[[technote.authors.affiliations]]
+name = "NSF-DOE Vera C. Rubin Observatory / NSF NOIRLab"
+internal_id = "RubinObs"
+ror = "https://ror.org/048g3cy84"
